@@ -17,8 +17,13 @@ export default {
     { hiragana: 'ふぁんとむはんたー', word: 'ファントムハンター' },
     { hiragana: 'おうごんのげきだん', word: '黄金の劇団' },
     { hiragana: 'しんろう', word: '深廊' },
-    { hiragana: 'しんろうのしゅうきょく', word: '深廊の終局' },
+    { hiragana: 'しんろうのしゅうきょく', word: '深廊の終曲' },
+    { hiragana: 'てんきゅうのけんげんせしよる', word: '天穹の顕現せし夜' },
     { hiragana: 'かげにしずむまぼろし', word: '影に沈む幻' },
+    { hiragana: 'こうけつのあかし', word: '紅血の証' },
     { hiragana: 'ろえんようれん', word: '炉炎溶錬' },
+    { hiragana: 'ろえんようれんのこころ', word: '炉炎溶錬の心' },
+    { hiragana: 'そうしのいぶつ', word: '創始の遺物' },
+    { hiragana: 'ようてんほうすいかいん', word: '遥天奉翠華引' },
   ]
 } as DictBase;

@@ -107,6 +107,16 @@ export default {
     { hiragana: 'ひげんのべありんぐ', word: '秘源のベアリング' },
     { hiragana: 'ひげんのしーす', word: '秘源のシース' },
     { hiragana: 'ひげんのこあ', word: '秘源のコア' },
+    { hiragana: 'あんこくのれつがん', word: '暗黒の裂眼' },
+    { hiragana: 'あんこくのかいかく', word: '暗黒の怪核' },
+    { hiragana: 'さいこうのりんう', word: '採光の鱗羽' },
+    { hiragana: 'ばんしょうのきかく', word: '万照の輝角' },
+    { hiragana: 'あくむのこがい', word: '悪夢の枯骸' },
+    { hiragana: 'りょうこうのだんび', word: '稜光の断尾' },
+    { hiragana: 'げんこうのれっしょう', word: '幻光の裂晶' },
+    { hiragana: 'げんこうのしょうりんせき', word: '幻光の晶鱗石' },
+    { hiragana: 'ちんせきぞうせいぶつ', word: '沈積増生物' },
+    { hiragana: 'ひょうせつのむみょうしん', word: '氷雪の無明心' },
 
     // 鉱物
     { hiragana: 'せきはく', word: '石珀' },

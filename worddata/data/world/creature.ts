@@ -8,6 +8,7 @@ export default {
     { hiragana: 'しょうちょう', word: '晶蝶' },
     { hiragana: 'りゅうのこ', word: 'リュウノコ' },
     { hiragana: 'らいめいせん', word: '雷鳴仙' },
+    { hiragana: 'さんごおうちゅう', word: '珊瑚王蟲' },
     { hiragana: 'きっこうちゅう', word: '吉光虫' },
     { hiragana: 'だじゅう', word: '駄獣' },
     { hiragana: 'らくらくだじゅう', word: 'ラクラク駄獣' },

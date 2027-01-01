@@ -112,6 +112,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>悪夢の枯骸</string>
+  <key>shortcut</key>
+  <string>あくむのこがい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>浅瀬神社</string>
   <key>shortcut</key>
   <string>あさせじんじゃ</string>
@@ -295,6 +301,12 @@
   <string>アビサルドラゴエア</string>
   <key>shortcut</key>
   <string>あびさるどらごえあ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アビス教団</string>
+  <key>shortcut</key>
+  <string>あびすきょうだん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -562,6 +574,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>アルクジーノ</string>
+  <key>shortcut</key>
+  <string>あるくじーの</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アルクティカ区</string>
+  <key>shortcut</key>
+  <string>あるくてぃかく</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>アルケー</string>
   <key>shortcut</key>
   <string>あるけー</string>
@@ -670,6 +694,24 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>荒地の木の精</string>
+  <key>shortcut</key>
+  <string>あれちのきのせい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>荒地の木の精</string>
+  <key>shortcut</key>
+  <string>あれちのれーしー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>荒地のワイルドハント</string>
+  <key>shortcut</key>
+  <string>あれちのわいるどはんと</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>アロニ</string>
   <key>shortcut</key>
   <string>あろに</string>
@@ -685,6 +727,18 @@
   <string>闇域</string>
   <key>shortcut</key>
   <string>あんいき</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>暗黒の怪核</string>
+  <key>shortcut</key>
+  <string>あんこくのかいかく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>暗黒の裂眼</string>
+  <key>shortcut</key>
+  <string>あんこくのれつがん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -790,6 +844,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>異怪の獣連盟</string>
+  <key>shortcut</key>
+  <string>いかいのけものれんめい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>イキ</string>
   <key>shortcut</key>
   <string>いき</string>
@@ -811,6 +871,18 @@
   <string>イコル</string>
   <key>shortcut</key>
   <string>いこる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>異種合成獣</string>
+  <key>shortcut</key>
+  <string>いしゅごうせいじゅう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>移霄導天真君</string>
+  <key>shortcut</key>
+  <string>いしょうどうてんしんくん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -877,6 +949,12 @@
   <string>遺跡防衛者</string>
   <key>shortcut</key>
   <string>いせきぼうえいしゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>異端を狩る熔刃</string>
+  <key>shortcut</key>
+  <string>いたんをかるようじん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1153,6 +1231,18 @@
   <string>異怪の獣</string>
   <key>shortcut</key>
   <string>ヴぁるこどらく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>異怪の獣連盟</string>
+  <key>shortcut</key>
+  <string>ゔぁるこどらくれんめい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>異怪の獣連盟</string>
+  <key>shortcut</key>
+  <string>ヴぁるこどらくれんめい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1492,6 +1582,42 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <key>shortcut</key>
+  <string>ゔぉじゃのーい・どむべるてぃえふ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <key>shortcut</key>
+  <string>ヴぉじゃのーい・どむべるてぃえふ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <key>shortcut</key>
+  <string>ゔぉじゃのーいどむべるてぃえふ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <key>shortcut</key>
+  <string>ヴぉじゃのーいどむべるてぃえふ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴォルゴグラード</string>
+  <key>shortcut</key>
+  <string>ゔぉるごぐらーど</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴォルゴグラード</string>
+  <key>shortcut</key>
+  <string>ヴぉるごぐらーど</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ヴクブ・カキシュの塔</string>
   <key>shortcut</key>
   <string>ゔくぶ・かきしゅのとう</string>
@@ -1525,6 +1651,18 @@
   <string>卯師匠</string>
   <key>shortcut</key>
   <string>うししょう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>烏髄</string>
+  <key>shortcut</key>
+  <string>うずい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>烏髄の孤灯</string>
+  <key>shortcut</key>
+  <string>うずいのことう</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1663,6 +1801,18 @@
   <string>永遠のオアシス</string>
   <key>shortcut</key>
   <string>えいえんのおあしす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>永久超越統制</string>
+  <key>shortcut</key>
+  <string>えいきゅうちょうえつとうせい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>永久超越統制マトリックス</string>
+  <key>shortcut</key>
+  <string>えいきゅうちょうえつとうせいまとりっくす</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1924,6 +2074,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>炎烈</string>
+  <key>shortcut</key>
+  <string>えんれつ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>炎烈獅牙</string>
+  <key>shortcut</key>
+  <string>えんれつしが</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>黄金王獣</string>
   <key>shortcut</key>
   <string>おうごんおうじゅう</string>
@@ -2008,6 +2170,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>狼の武勲詩</string>
+  <key>shortcut</key>
+  <string>おおかみのぶくんし</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>オクーロフ</string>
   <key>shortcut</key>
   <string>おくーろふ</string>
@@ -2035,6 +2203,18 @@
   <string>オシカ・ナタ</string>
   <key>shortcut</key>
   <string>おしかなた</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>おすてんゔぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>おすてんヴぃねと</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -2488,6 +2668,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>神の心</string>
+  <key>shortcut</key>
+  <string>かみのこころ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>神の碁盤</string>
   <key>shortcut</key>
   <string>かみのごばん</string>
@@ -2611,6 +2797,18 @@
   <string>観月者号</string>
   <key>shortcut</key>
   <string>かんげつしゃごう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>含光</string>
+  <key>shortcut</key>
+  <string>がんこう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>贋作の駿角</string>
+  <key>shortcut</key>
+  <string>がんさくのしゅんかく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -2974,6 +3172,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>胸中の谺</string>
+  <key>shortcut</key>
+  <string>きょうちゅうのこだま</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>狂蔓ブリーチャープリムス</string>
   <key>shortcut</key>
   <string>きょうまんぶりーちゃーぷりむす</string>
@@ -3007,6 +3211,12 @@
   <string>巨淵洞口</string>
   <key>shortcut</key>
   <string>きょえんほらぐち</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>虚界</string>
+  <key>shortcut</key>
+  <string>きょかい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3091,6 +3301,12 @@
   <string>キリル・チュードミロヴィッチ・フリンズ</string>
   <key>shortcut</key>
   <string>きりるちゅーどみろヴぃっちふりんず</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>記録プリズム</string>
+  <key>shortcut</key>
+  <string>きろくぷりずむ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3241,6 +3457,12 @@
   <string>空洞の夢が殻を破る場所</string>
   <key>shortcut</key>
   <string>くうどうのゆめがからをやぶるばしょ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>空の執政</string>
+  <key>shortcut</key>
+  <string>くうのしっせい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3502,6 +3724,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>クルチェヴァ</string>
+  <key>shortcut</key>
+  <string>くるちぇゔぁ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>クルチェヴァ</string>
+  <key>shortcut</key>
+  <string>くるちぇヴぁ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>グルポフ</string>
   <key>shortcut</key>
   <string>ぐるぽふ</string>
@@ -3583,6 +3817,36 @@
   <string>クロリンデ</string>
   <key>shortcut</key>
   <string>くろりんで</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>グロワツァ</string>
+  <key>shortcut</key>
+  <string>ぐろわつぁ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>グロワツァ・ストリヴォージャ</string>
+  <key>shortcut</key>
+  <string>ぐろわつぁ・すとりゔぉーじゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>グロワツァ・ストリヴォージャ</string>
+  <key>shortcut</key>
+  <string>ぐろわつぁ・すとりヴぉーじゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>グロワツァ・ストリヴォージャ</string>
+  <key>shortcut</key>
+  <string>ぐろわつぁすとりゔぉーじゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>グロワツァ・ストリヴォージャ</string>
+  <key>shortcut</key>
+  <string>ぐろわつぁすとりヴぉーじゃ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3838,6 +4102,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>幻光の晶鱗石</string>
+  <key>shortcut</key>
+  <string>げんこうのしょうりんせき</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>幻光の裂晶</string>
+  <key>shortcut</key>
+  <string>げんこうのれっしょう</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>原始胎海</string>
   <key>shortcut</key>
   <string>げんしたいかい</string>
@@ -3847,6 +4123,12 @@
   <string>原始胎海の水</string>
   <key>shortcut</key>
   <string>げんしたいかいのみず</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>原質力</string>
+  <key>shortcut</key>
+  <string>げんしつりょく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3994,6 +4276,24 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>コヴァレフスキー</string>
+  <key>shortcut</key>
+  <string>こゔぁれふすきー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>コヴァレフスキー</string>
+  <key>shortcut</key>
+  <string>こヴぁれふすきー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>光界</string>
+  <key>shortcut</key>
+  <string>こうかい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>業果材</string>
   <key>shortcut</key>
   <string>ごうかざい</string>
@@ -4024,6 +4324,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>紅血の証</string>
+  <key>shortcut</key>
+  <string>こうけつのあかし</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>恒常からくり陣形</string>
   <key>shortcut</key>
   <string>こうじょうからくりじんけい</string>
@@ -4033,6 +4339,18 @@
   <string>合成獣</string>
   <key>shortcut</key>
   <string>ごうせいじゅう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>合成獣・シェルスピナー</string>
+  <key>shortcut</key>
+  <string>ごうせいじゅう・しぇるすぴなー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>合成獣・シェルスピナー</string>
+  <key>shortcut</key>
+  <string>ごうせいじゅうしぇるすぴなー</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4051,6 +4369,12 @@
   <string>高速移送ステーション</string>
   <key>shortcut</key>
   <string>こうそくいそうすてーしょん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>虹蛇の雨弦</string>
+  <key>shortcut</key>
+  <string>こうだのうげん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4168,6 +4492,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>黒蝕</string>
+  <key>shortcut</key>
+  <string>こくしょく</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>黒色物質</string>
   <key>shortcut</key>
   <string>こくしょくぶっしつ</string>
@@ -4225,6 +4555,12 @@
   <string>古獣の氷原</string>
   <key>shortcut</key>
   <string>こじゅうのひょうげん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>コストマロフ</string>
+  <key>shortcut</key>
+  <string>こすとまろふ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4348,6 +4684,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ころれゔぃちゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ころれヴぃちゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>コロレフスキー劇場</string>
   <key>shortcut</key>
   <string>ころれふすきーげきじょう</string>
@@ -4417,6 +4765,24 @@
   <string>サーンドルの渡し守</string>
   <key>shortcut</key>
   <string>さーんどるのわたしもり</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>災禍古樹</string>
+  <key>shortcut</key>
+  <string>さいかこじゅ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>災憾</string>
+  <key>shortcut</key>
+  <string>さいかん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>採光の鱗羽</string>
+  <key>shortcut</key>
+  <string>さいこうのりんう</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4600,6 +4966,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>三眼五顕仙人</string>
+  <key>shortcut</key>
+  <string>さんがんごけんせんにん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>サングイト</string>
   <key>shortcut</key>
   <string>さんぐいと</string>
@@ -4609,6 +4981,12 @@
   <string>サングマハベイ</string>
   <key>shortcut</key>
   <string>さんぐまはべい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>珊瑚王蟲</string>
+  <key>shortcut</key>
+  <string>さんごおうちゅう</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4783,6 +5161,12 @@
   <string>シェセプアンク</string>
   <key>shortcut</key>
   <string>しぇせぷあんく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>シェルスピナー</string>
+  <key>shortcut</key>
+  <string>しぇるすぴなー</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4972,6 +5356,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>シナイモス</string>
+  <key>shortcut</key>
+  <string>しないもす</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>シナバースピンドル</string>
   <key>shortcut</key>
   <string>しなばーすぴんどる</string>
@@ -4987,6 +5377,12 @@
   <string>死念の棺</string>
   <key>shortcut</key>
   <string>しねんのひつぎ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>死の執政</string>
+  <key>shortcut</key>
+  <string>しのしっせい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -5314,6 +5710,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>守護者・堕天</string>
+  <key>shortcut</key>
+  <string>しゅごしゃ・だてん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>守護者・堕天</string>
+  <key>shortcut</key>
+  <string>しゅごしゃだてん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>シュバランケ</string>
   <key>shortcut</key>
   <string>しゅばらんけ</string>
@@ -5422,6 +5830,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>銷虹霽雨真君</string>
+  <key>shortcut</key>
+  <string>しょうこうせいうしんくん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>浄光の羽根</string>
   <key>shortcut</key>
   <string>じょうこうのはね</string>
@@ -5461,6 +5875,12 @@
   <string>晶石カサキノコ</string>
   <key>shortcut</key>
   <string>しょうせきかさきのこ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>晶石肌のフェイ</string>
+  <key>shortcut</key>
+  <string>しょうせきはだのふぇい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -5521,6 +5941,12 @@
   <string>ショコアトゥルの種</string>
   <key>shortcut</key>
   <string>しょこあとぅるのたね</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>女皇</string>
+  <key>shortcut</key>
+  <string>じょこう</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -5668,6 +6094,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>人界</string>
+  <key>shortcut</key>
+  <string>じんかい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>尋瑰納琦真君</string>
+  <key>shortcut</key>
+  <string>じんかいのうきしんくん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>申鶴</string>
   <key>shortcut</key>
   <string>しんかく</string>
@@ -5695,6 +6133,12 @@
   <string>深境螺旋</string>
   <key>shortcut</key>
   <string>しんきょうらせん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>真言の匣</string>
+  <key>shortcut</key>
+  <string>しんごんのはこ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -5788,7 +6232,7 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>深廊の終局</string>
+  <string>深廊の終曲</string>
   <key>shortcut</key>
   <string>しんろうのしゅうきょく</string>
 </dict>
@@ -5890,6 +6334,42 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>スヴェネルド</string>
+  <key>shortcut</key>
+  <string>すゔぇねるど</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スヴェネルド</string>
+  <key>shortcut</key>
+  <string>すヴぇねるど</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スヴェネルド・ポリフィール</string>
+  <key>shortcut</key>
+  <string>すゔぇねるど・ぽりふぃーる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スヴェネルド・ポリフィール</string>
+  <key>shortcut</key>
+  <string>すヴぇねるど・ぽりふぃーる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スヴェネルド・ポリフィール</string>
+  <key>shortcut</key>
+  <string>すゔぇねるどぽりふぃーる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スヴェネルド・ポリフィール</string>
+  <key>shortcut</key>
+  <string>すヴぇねるどぽりふぃーる</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>スーシ</string>
   <key>shortcut</key>
   <string>すーし</string>
@@ -5947,6 +6427,12 @@
   <string>スケプティック団</string>
   <key>shortcut</key>
   <string>すけぷてぃっくだん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スコルディリト</string>
+  <key>shortcut</key>
+  <string>すこるでぃりと</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -6055,6 +6541,18 @@
   <string>スネージナヤ皇立軌道運輸局</string>
   <key>shortcut</key>
   <string>すねーじなやこうりつきどううんゆきょく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スネージナヤ通史</string>
+  <key>shortcut</key>
+  <string>すねーじなやつうし</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>スネージナヤ通史補編</string>
+  <key>shortcut</key>
+  <string>すねーじなやつうしほへん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -6346,6 +6844,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>聖祭者の輝杖</string>
+  <key>shortcut</key>
+  <string>せいさいしゃのきじょう</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>聖山の心</string>
   <key>shortcut</key>
   <string>せいざんのこころ</string>
@@ -6382,19 +6886,25 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>生の執政</string>
+  <key>shortcut</key>
+  <string>せいのしっせい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>西風の砦</string>
   <key>shortcut</key>
   <string>せいふうのとりで</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>星峰の剣</string>
+  <string>星鋒の剣</string>
   <key>shortcut</key>
   <string>せいほうのけん</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>星峰の剣</string>
+  <string>星鋒の剣</string>
   <key>shortcut</key>
   <string>せいほうのつるぎ</string>
 </dict>
@@ -6634,6 +7144,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>全域監護</string>
+  <key>shortcut</key>
+  <string>ぜんいきかんご</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>全域監護者</string>
+  <key>shortcut</key>
+  <string>ぜんいきかんごしゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>千岩</string>
   <key>shortcut</key>
   <string>せんがん</string>
@@ -6643,6 +7165,12 @@
   <string>千岩軍</string>
   <key>shortcut</key>
   <string>せんがんぐん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>千鈞懸黎</string>
+  <key>shortcut</key>
+  <string>せんきんけんれい</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -6730,6 +7258,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>旋流の讃美歌</string>
+  <key>shortcut</key>
+  <string>せんりゅうのさんびか</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>仙霊</string>
   <key>shortcut</key>
   <string>せんれい</string>
@@ -6766,6 +7300,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>霜契の金枝</string>
+  <key>shortcut</key>
+  <string>そうけいのきんし</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>草激化</string>
   <key>shortcut</key>
   <string>そうげきか</string>
@@ -6796,6 +7336,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>創始の遺物</string>
+  <key>shortcut</key>
+  <string>そうしのいぶつ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>蒼晶螺</string>
   <key>shortcut</key>
   <string>そうしょうら</string>
@@ -6808,9 +7354,27 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>霜辰</string>
+  <key>shortcut</key>
+  <string>そうしん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>創世結晶</string>
   <key>shortcut</key>
   <string>そうせいけっしょう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>蒼星の王廷</string>
+  <key>shortcut</key>
+  <string>そうせいのおうてい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>霜雪の契</string>
+  <key>shortcut</key>
+  <string>そうせつのちぎり</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -6901,6 +7465,12 @@
   <string>素論派</string>
   <key>shortcut</key>
   <string>そろんは</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>存続の試練</string>
+  <key>shortcut</key>
+  <string>そんぞくのしれん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -7096,6 +7666,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>断罪の釘</string>
+  <key>shortcut</key>
+  <string>だんざいのくぎ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>丹砂崖</string>
   <key>shortcut</key>
   <string>たんしゃがい</string>
@@ -7117,6 +7693,12 @@
   <string>チェコタ</string>
   <key>shortcut</key>
   <string>ちぇこた</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>チェナレカ</string>
+  <key>shortcut</key>
+  <string>ちぇなれか</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -7294,6 +7876,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>長生</string>
+  <key>shortcut</key>
+  <string>ちょうせい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>チョコタスタウン</string>
   <key>shortcut</key>
   <string>ちょこたすたうん</string>
@@ -7366,6 +7954,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>沈積増生物</string>
+  <key>shortcut</key>
+  <string>ちんせきぞうせいぶつ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>沈瓏淵</string>
   <key>shortcut</key>
   <string>ちんろうえん</string>
@@ -7411,6 +8005,12 @@
   <string>擬似天体の台座</string>
   <key>shortcut</key>
   <string>つぃつぃみとるのだいざ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>青枰</string>
+  <key>shortcut</key>
+  <string>つぃんぴん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -7576,6 +8176,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>デール・グラード</string>
+  <key>shortcut</key>
+  <string>でーる・ぐらーど</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>デール・グラード</string>
+  <key>shortcut</key>
+  <string>でーるぐらーど</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>デカラビアン</string>
   <key>shortcut</key>
   <string>でからびあん</string>
@@ -7696,6 +8308,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>天穹の顕現せし夜</string>
+  <key>shortcut</key>
+  <string>てんきゅうのけんげんせしよる</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>天穹の谷</string>
   <key>shortcut</key>
   <string>てんきゅうのたに</string>
@@ -7705,6 +8323,12 @@
   <string>天空紀行</string>
   <key>shortcut</key>
   <string>てんくうきこう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>天空の島</string>
+  <key>shortcut</key>
+  <string>てんくうのしま</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -7753,6 +8377,12 @@
   <string>天の舟</string>
   <key>shortcut</key>
   <string>てんのふね</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>天理</string>
+  <key>shortcut</key>
+  <string>てんり</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -7954,6 +8584,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>時の執政</string>
+  <key>shortcut</key>
+  <string>ときのしっせい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>特巡隊</string>
   <key>shortcut</key>
   <string>とくじゅんたい</string>
@@ -8062,6 +8698,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ドムベルティエフ</string>
+  <key>shortcut</key>
+  <string>どむべるてぃえふ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ドモヴォーイ</string>
   <key>shortcut</key>
   <string>どもゔぉーい</string>
@@ -8083,6 +8725,12 @@
   <string>小さき者</string>
   <key>shortcut</key>
   <string>どもヴぉーい</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>灯のビブリオチェーカ</string>
+  <key>shortcut</key>
+  <string>ともしびのびぶりおちぇーか</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -8218,6 +8866,36 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ナタリア</string>
+  <key>shortcut</key>
+  <string>なたりあ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ナタリア・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>なたりあ・ふぉん・おすてんゔぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ナタリア・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>なたりあ・ふぉん・おすてんヴぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ナタリア・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>なたりあふぉんおすてんゔぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ナタリア・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>なたりあふぉんおすてんヴぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>名椎の浜</string>
   <key>shortcut</key>
   <string>なづちのはま</string>
@@ -8314,6 +8992,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>鳴海栖霞真君</string>
+  <key>shortcut</key>
+  <string>なるみせいかしんくん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>南天門</string>
   <key>shortcut</key>
   <string>なんてんもん</string>
@@ -8380,6 +9064,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>虹蛇の雨弦</string>
+  <key>shortcut</key>
+  <string>にじへびのうげん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>日月前事</string>
   <key>shortcut</key>
   <string>にちげつぜんじ</string>
@@ -8389,6 +9079,12 @@
   <string>ニヒリット</string>
   <key>shortcut</key>
   <string>にひりっと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ニョルムガルド</string>
+  <key>shortcut</key>
+  <string>にょるむがるど</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -8449,6 +9145,36 @@
   <string>ネフェル</string>
   <key>shortcut</key>
   <string>ねふぇる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ネプラ</string>
+  <key>shortcut</key>
+  <string>ねぷら</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ネプラ・コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ねぷら・ころれゔぃちゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ネプラ・コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ねぷら・ころれヴぃちゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ネプラ・コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ねぷらころれゔぃちゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ネプラ・コロレヴィチャ</string>
+  <key>shortcut</key>
+  <string>ねぷらころれヴぃちゃ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -8638,6 +9364,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ハイジェード</string>
+  <key>shortcut</key>
+  <string>はいじぇーど</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ハイポセレニア</string>
   <key>shortcut</key>
   <string>はいぽせれにあ</string>
@@ -8788,6 +9520,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>果ての花の海</string>
+  <key>shortcut</key>
+  <string>はてのはなのうみ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>波濤の投錨者</string>
   <key>shortcut</key>
   <string>はとうのとうびょうしゃ</string>
@@ -8902,6 +9640,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ハルヤック</string>
+  <key>shortcut</key>
+  <string>はるやっく</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>パレ・メルモニア</string>
   <key>shortcut</key>
   <string>ぱれ・めるもにあ</string>
@@ -8935,6 +9679,12 @@
   <string>バレリー</string>
   <key>shortcut</key>
   <string>ばれりー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>バロウビースト</string>
+  <key>shortcut</key>
+  <string>ばろうびーすと</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -8977,6 +9727,12 @@
   <string>万種母樹</string>
   <key>shortcut</key>
   <string>ばんしゅぼじゅ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>万照の輝角</string>
+  <key>shortcut</key>
+  <string>ばんしょうのきかく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -9094,6 +9850,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>秘星の聖典</string>
+  <key>shortcut</key>
+  <string>ひせいのせいてん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ビディー</string>
   <key>shortcut</key>
   <string>びでぃー</string>
@@ -9184,6 +9946,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>氷雪の無明心</string>
+  <key>shortcut</key>
+  <string>ひょうせつのむみょうしん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>氷風組曲</string>
   <key>shortcut</key>
   <string>ひょうふうくみきょく</string>
@@ -9241,6 +10009,12 @@
   <string>ピンばあや</string>
   <key>shortcut</key>
   <string>ぴんばあや</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>萍末</string>
+  <key>shortcut</key>
+  <string>ぴんま</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -9442,6 +10216,36 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>フォティオス</string>
+  <key>shortcut</key>
+  <string>ふぉてぃおす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フォティオス・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>ふぉてぃおす・ふぉん・おすてんゔぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フォティオス・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>ふぉてぃおす・ふぉん・おすてんヴぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フォティオス・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>ふぉてぃおすふぉんおすてんゔぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フォティオス・フォン・オステンヴィネト</string>
+  <key>shortcut</key>
+  <string>ふぉてぃおすふぉんおすてんヴぃねと</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>フォボス</string>
   <key>shortcut</key>
   <string>ふぉぼす</string>
@@ -9508,6 +10312,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>浮錦</string>
+  <key>shortcut</key>
+  <string>ふきん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>プクプク獣</string>
   <key>shortcut</key>
   <string>ぷくぷくじゅう</string>
@@ -9529,6 +10339,12 @@
   <string>浮舎</string>
   <key>shortcut</key>
   <string>ふしゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>浮錦</string>
+  <key>shortcut</key>
+  <string>ふじん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -10108,6 +10924,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ボドヴァル</string>
+  <key>shortcut</key>
+  <string>ぼどゔぁる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ボドヴァル</string>
+  <key>shortcut</key>
+  <string>ぼどヴぁる</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ボドヴァロヴィッチ</string>
   <key>shortcut</key>
   <string>ぼどゔぁろゔぃっち</string>
@@ -10144,27 +10972,27 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ポヨヨン岩キノコン</string>
+  <string>ボヨヨン岩キノコン</string>
   <key>shortcut</key>
-  <string>ぽよよんいわきのこん</string>
+  <string>ぼよよんいわきのこん</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ポヨヨン風キノコン</string>
+  <string>ボヨヨン風キノコン</string>
   <key>shortcut</key>
-  <string>ぽよよんかぜきのこん</string>
+  <string>ぼよよんかぜきのこん</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ポヨヨン雷キノコン</string>
+  <string>ボヨヨン雷キノコン</string>
   <key>shortcut</key>
-  <string>ぽよよんかみなりきのこん</string>
+  <string>ぼよよんかみなりきのこん</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ポヨヨン炎キノコン</string>
+  <string>ボヨヨン炎キノコン</string>
   <key>shortcut</key>
-  <string>ぽよよんほのおきのこん</string>
+  <string>ぼよよんほのおきのこん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -10177,6 +11005,12 @@
   <string>ホラワイガ・ンゴウボウ</string>
   <key>shortcut</key>
   <string>ほらわいがんごうぼう</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ポリフィール</string>
+  <key>shortcut</key>
+  <string>ぽりふぃーる</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -10492,6 +11326,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>三日月の含光</string>
+  <key>shortcut</key>
+  <string>みかづきのがんこう</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>御輿千代</string>
   <key>shortcut</key>
   <string>みこしちよ</string>
@@ -10660,6 +11500,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ムーシュ＝テヒル</string>
+  <key>shortcut</key>
+  <string>むーしゅてひる</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ムーナタ人</string>
   <key>shortcut</key>
   <string>むーなたじん</string>
@@ -10750,6 +11596,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>無智の凝氷体</string>
+  <key>shortcut</key>
+  <string>むちのぎょうひょうたい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ムトタ</string>
   <key>shortcut</key>
   <string>むとた</string>
@@ -10771,6 +11623,24 @@
   <string>無覆の間</string>
   <key>shortcut</key>
   <string>むふくのま</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>無法の異怪の獣</string>
+  <key>shortcut</key>
+  <string>むほうのいかいのけもの</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>無法の異怪の獣</string>
+  <key>shortcut</key>
+  <string>むほうのゔぁるこどらく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>無法の異怪の獣</string>
+  <key>shortcut</key>
+  <string>むほうのヴぁるこどらく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11044,6 +11914,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>薬君</string>
+  <key>shortcut</key>
+  <string>やくくん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>薬蝶の谷</string>
   <key>shortcut</key>
   <string>やくちょうのたに</string>
@@ -11110,9 +11986,27 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>夜祷者</string>
+  <key>shortcut</key>
+  <string>やとうしゃ</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ヤドカニ</string>
   <key>shortcut</key>
   <string>やどかに</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヤドリギ</string>
+  <key>shortcut</key>
+  <string>やどりぎ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヤドリギ計画</string>
+  <key>shortcut</key>
+  <string>やどりぎけいかく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11215,6 +12109,12 @@
   <string>融雪導水路</string>
   <key>shortcut</key>
   <string>ゆうせつどうすいろ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>游雪のブレードガーディアン</string>
+  <key>shortcut</key>
+  <string>ゆうせつのぶれーどがーでぃあん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11338,6 +12238,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>熔刃</string>
+  <key>shortcut</key>
+  <string>ようじん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>遥天奉翠華引</string>
+  <key>shortcut</key>
+  <string>ようてんほうすいかいん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ヨォーヨ</string>
   <key>shortcut</key>
   <string>よぉーよ</string>
@@ -11377,6 +12289,12 @@
   <string>夜泊石</string>
   <key>shortcut</key>
   <string>よどまりいし</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>夜を紡ぐ天鏡</string>
+  <key>shortcut</key>
+  <string>よるをつむぐてんきょう</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11521,6 +12439,12 @@
   <string>ラドヴィドヴィチ</string>
   <key>shortcut</key>
   <string>らどヴぃどヴぃち</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>羅網の針</string>
+  <key>shortcut</key>
+  <string>らもうのはり</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11680,7 +12604,7 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>留雲借</string>
+  <string>留雲</string>
   <key>shortcut</key>
   <string>りゅううん</string>
 </dict>
@@ -11725,6 +12649,12 @@
   <string>琉鱗石</string>
   <key>shortcut</key>
   <string>りゅうりんせき</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>稜光の断尾</string>
+  <key>shortcut</key>
+  <string>りょうこうのだんび</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11920,6 +12850,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>霊淵</string>
+  <key>shortcut</key>
+  <string>れいえん</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>霊矩関</string>
   <key>shortcut</key>
   <string>れいくかん</string>
@@ -12070,6 +13006,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>レンナ</string>
+  <key>shortcut</key>
+  <string>れんな</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>レンポ島</string>
   <key>shortcut</key>
   <string>れんぽとう</string>
@@ -12091,6 +13033,12 @@
   <string>炉炎溶錬</string>
   <key>shortcut</key>
   <string>ろえんようれん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>炉炎溶錬の心</string>
+  <key>shortcut</key>
+  <string>ろえんようれんのこころ</string>
 </dict>
 <dict>
   <key>phrase</key>

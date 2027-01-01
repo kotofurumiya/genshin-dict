@@ -44,6 +44,7 @@ export default {
     { hiragana: 'すねーじなや・ぐらーど', word: 'スネージナヤ・グラード' },
     { hiragana: 'せんとらるすてーしょん', word: 'セントラルステーション' },
     { hiragana: 'ぞるぬぃく', word: 'ゾルヌィ区' },
+    { hiragana: 'あるくてぃかく', word: 'アルクティカ区' },
     { hiragana: 'きょだいなるほのおのかんじょうつうろ', word: '巨大なる炎の環状通路' },
     { hiragana: 'きょだいなるほのおのろしん', word: '巨大なる炎の炉心' },
     { hiragana: 'すねーじなやぱれす', word: 'スネージナヤパレス' },
@@ -59,6 +60,7 @@ export default {
     { hiragana: 'せらーがーでん', word: 'セラーガーデン' },
     { hiragana: 'せらーがーでんれすとらん', word: 'セラーガーデン・レストラン' },
     { hiragana: 'せらーがーでん・れすとらん', word: 'セラーガーデン・レストラン' },
+    { hiragana: 'ともしびのびぶりおちぇーか', word: '灯のビブリオチェーカ', note: 'スネージナヤ・グラードの書店' },
 
     // 白樺の雪葬地
     { hiragana: 'しらかばのせっそうち', word: '白樺の雪葬地' },
@@ -104,5 +106,8 @@ export default {
     // 古代
     { hiragana: 'ひゅぺるぼれいあ', word: 'ヒュペルボレイア' },
     { hiragana: 'きっちぇゔ', word: 'キッチェヴ' },
+    { hiragana: 'でーるぐらーど', word: 'デール・グラード', note: '水の精の領地' },
+    { hiragana: 'でーる・ぐらーど', word: 'デール・グラード', note: '水の精の領地' },
+    { hiragana: 'ゔぉるごぐらーど', word: 'ヴォルゴグラード', note: 'ワセリーサ・ヴォジャノヴナが大公を務めた地' },
   ]
 } as DictBase;

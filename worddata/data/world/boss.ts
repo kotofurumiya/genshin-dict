@@ -66,9 +66,17 @@ export default {
     { hiragana: 'くらきえんむのぬし', word: '昏き魘夢の主' },
     { hiragana: 'あふぁーるのとり', word: 'アファールの鳥', note: '空の神殿のクエストボス' },
     { hiragana: 'しゅうこうのつきやもり', word: '集光の月ヤモリ' },
+    { hiragana: 'しゅごしゃだてん', word: '守護者・堕天' },
+    { hiragana: 'しゅごしゃ・だてん', word: '守護者・堕天' },
     { hiragana: 'ふりゅーげるれーゔぇ', word: 'フリューゲルレーヴェ' },
+    { hiragana: 'ゆうせつのぶれーどがーでぃあん', word: '游雪のブレードガーディアン' },
     { hiragana: 'ふめつのふくさんぶつ', word: '不滅の副産物' },
     { hiragana: 'とうびょうしゃ', word: '投錨者' },
     { hiragana: 'はとうのとうびょうしゃ', word: '波濤の投錨者' },
+    { hiragana: 'えいきゅうちょうえつとうせいまとりっくす', word: '永久超越統制マトリックス' },
+    { hiragana: 'えいきゅうちょうえつとうせい', word: '永久超越統制' },
+    { hiragana: 'しぇるすぴなー', word: 'シェルスピナー' },
+    { hiragana: 'ごうせいじゅうしぇるすぴなー', word: '合成獣・シェルスピナー' },
+    { hiragana: 'ごうせいじゅう・しぇるすぴなー', word: '合成獣・シェルスピナー' },
   ]
 } as DictBase;
