@@ -190,9 +190,33 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>アストローギスト</string>
+  <key>shortcut</key>
+  <string>あすとろーぎすと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アストローギスト・モナ・メギストス</string>
+  <key>shortcut</key>
+  <string>あすとろーぎすと・もな・めぎすとす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アストローギスト・モナ・メギストス</string>
+  <key>shortcut</key>
+  <string>あすとろーぎすともなめぎすとす</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>アストロマンサー・バーベロス・トリスメギストス</string>
   <key>shortcut</key>
   <string>あすとろまんさー・ばーべろす・とりすめぎすとす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アストロマンサー・バーベロス・トリスメギストス</string>
+  <key>shortcut</key>
+  <string>あすとろまんさーばーべろすとりすめぎすとす</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -643,6 +667,12 @@
   <string>アルベド</string>
   <key>shortcut</key>
   <string>あるべど</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>アルベリヒ</string>
+  <key>shortcut</key>
+  <string>あるべりひ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1258,18 +1288,6 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ヴァレシェク</string>
-  <key>shortcut</key>
-  <string>ゔぁれしぇく</string>
-</dict>
-<dict>
-  <key>phrase</key>
-  <string>ヴァレシェク</string>
-  <key>shortcut</key>
-  <string>ヴぁれしぇく</string>
-</dict>
-<dict>
-  <key>phrase</key>
   <string>ヴィシャップ</string>
   <key>shortcut</key>
   <string>ゔぃしゃっぷ</string>
@@ -1528,6 +1546,18 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>ヴェレシェク</string>
+  <key>shortcut</key>
+  <string>ゔぇれしぇく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ヴェレシェク</string>
+  <key>shortcut</key>
+  <string>ヴぇれしぇく</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>ウェンティ</string>
   <key>shortcut</key>
   <string>うぇんてぃ</string>
@@ -1582,27 +1612,27 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <string>ヴォジャノーイ・ドンベルティエフ</string>
   <key>shortcut</key>
-  <string>ゔぉじゃのーい・どむべるてぃえふ</string>
+  <string>ゔぉじゃのーい・どんべるてぃえふ</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <string>ヴォジャノーイ・ドンベルティエフ</string>
   <key>shortcut</key>
-  <string>ヴぉじゃのーい・どむべるてぃえふ</string>
+  <string>ヴぉじゃのーい・どんべるてぃえふ</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <string>ヴォジャノーイ・ドンベルティエフ</string>
   <key>shortcut</key>
-  <string>ゔぉじゃのーいどむべるてぃえふ</string>
+  <string>ゔぉじゃのーいどんべるてぃえふ</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ヴォジャノーイ・ドムベルティエフ</string>
+  <string>ヴォジャノーイ・ドンベルティエフ</string>
   <key>shortcut</key>
-  <string>ヴぉじゃのーいどむべるてぃえふ</string>
+  <string>ヴぉじゃのーいどんべるてぃえふ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -1932,6 +1962,12 @@
   <key>phrase</key>
   <string>エマニュエル・ギヨタン</string>
   <key>shortcut</key>
+  <string>えまにゅえる・ぎよたん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>エマニュエル・ギヨタン</string>
+  <key>shortcut</key>
   <string>えまにゅえるぎよたん</string>
 </dict>
 <dict>
@@ -2203,6 +2239,36 @@
   <string>オシカ・ナタ</string>
   <key>shortcut</key>
   <string>おしかなた</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オズ</string>
+  <key>shortcut</key>
+  <string>おず</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オズヴァルド・ラフナヴィネス</string>
+  <key>shortcut</key>
+  <string>おずゔぁるど・らふなゔぃねす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オズヴァルド・ラフナヴィネス</string>
+  <key>shortcut</key>
+  <string>おずヴぁるど・らふなヴぃねす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オズヴァルド・ラフナヴィネス</string>
+  <key>shortcut</key>
+  <string>おずゔぁるどらふなゔぃねす</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>オズヴァルド・ラフナヴィネス</string>
+  <key>shortcut</key>
+  <string>おずヴぁるどらふなヴぃねす</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -2503,6 +2569,12 @@
   <string>万葉</string>
   <key>shortcut</key>
   <string>かずは</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>カスパール</string>
+  <key>shortcut</key>
+  <string>かすぱーる</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -3589,6 +3661,12 @@
   <string>グライアイの眼</string>
   <key>shortcut</key>
   <string>ぐらいあいのめ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>クライナー</string>
+  <key>shortcut</key>
+  <string>くらいなー</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -4936,6 +5014,12 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>サリブ・ドーレイ</string>
+  <key>shortcut</key>
+  <string>さりぶどーれい</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>サルバ</string>
   <key>shortcut</key>
   <string>さるば</string>
@@ -5203,6 +5287,12 @@
   <string>ジェントルマン・アッシャー</string>
   <key>shortcut</key>
   <string>じぇんとるまん・あっしゃー</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ジェントルマン・アッシャー</string>
+  <key>shortcut</key>
+  <string>じぇんとるまんあっしゃー</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -5725,6 +5815,12 @@
   <string>シュバランケ</string>
   <key>shortcut</key>
   <string>しゅばらんけ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>シュミット</string>
+  <key>shortcut</key>
+  <string>しゅみっと</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -8698,12 +8794,6 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ドムベルティエフ</string>
-  <key>shortcut</key>
-  <string>どむべるてぃえふ</string>
-</dict>
-<dict>
-  <key>phrase</key>
   <string>ドモヴォーイ</string>
   <key>shortcut</key>
   <string>どもゔぉーい</string>
@@ -8797,6 +8887,12 @@
   <string>呑星の鯨</string>
   <key>shortcut</key>
   <string>どんせいのくじら</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ドンベルティエフ</string>
+  <key>shortcut</key>
+  <string>どんべるてぃえふ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -9055,6 +9151,12 @@
   <string>ニコライ・パクハン・イズマイール</string>
   <key>shortcut</key>
   <string>にこらいぱくはんいずまいーる</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ニコ・リヤン</string>
+  <key>shortcut</key>
+  <string>にこりやん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -9457,6 +9559,12 @@
   <string>バザル・エルトン</string>
   <key>shortcut</key>
   <string>ばざる・えるとん</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>バザル・エルトン</string>
+  <key>shortcut</key>
+  <string>ばざるえるとん</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -10078,6 +10186,30 @@
 </dict>
 <dict>
   <key>phrase</key>
+  <string>フィッシュル・ヴォン・ルフシュロス・ナフィードット</string>
+  <key>shortcut</key>
+  <string>ふぃっしゅる・ゔぉん・るふしゅろす・なふぃーどっと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フィッシュル・ヴォン・ルフシュロス・ナフィードット</string>
+  <key>shortcut</key>
+  <string>ふぃっしゅる・ヴぉん・るふしゅろす・なふぃーどっと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フィッシュル・ヴォン・ルフシュロス・ナフィードット</string>
+  <key>shortcut</key>
+  <string>ふぃっしゅるゔぉんるふしゅろすなふぃーどっと</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フィッシュル・ヴォン・ルフシュロス・ナフィードット</string>
+  <key>shortcut</key>
+  <string>ふぃっしゅるヴぉんるふしゅろすなふぃーどっと</string>
+</dict>
+<dict>
+  <key>phrase</key>
   <string>フィッシュル皇女物語</string>
   <key>shortcut</key>
   <string>ふぃっしゅるおうじょものがたり</string>
@@ -10447,6 +10579,18 @@
   <string>フリーナ</string>
   <key>shortcut</key>
   <string>ふりーな</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フリーナ・ドゥ・フォンテーヌ</string>
+  <key>shortcut</key>
+  <string>ふりーな・どぅ・ふぉんてーぬ</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>フリーナ・ドゥ・フォンテーヌ</string>
+  <key>shortcut</key>
+  <string>ふりーなどぅふぉんてーぬ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11446,27 +11590,27 @@
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ミルコ・ラドヴィドヴィチ・ヴァレシェク</string>
+  <string>ミルコ・ラドヴィドヴィチ・ヴェレシェク</string>
   <key>shortcut</key>
-  <string>みるこ・らどゔぃどゔぃち・ゔぁれしぇく</string>
+  <string>みるこ・らどゔぃどゔぃち・ゔぇれしぇく</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ミルコ・ラドヴィドヴィチ・ヴァレシェク</string>
+  <string>ミルコ・ラドヴィドヴィチ・ヴェレシェク</string>
   <key>shortcut</key>
-  <string>みるこ・らどヴぃどヴぃち・ヴぁれしぇく</string>
+  <string>みるこ・らどヴぃどヴぃち・ヴぇれしぇく</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ミルコ・ラドヴィドヴィチ・ヴァレシェク</string>
+  <string>ミルコ・ラドヴィドヴィチ・ヴェレシェク</string>
   <key>shortcut</key>
-  <string>みるこらどゔぃどゔぃちゔぁれしぇく</string>
+  <string>みるこらどゔぃどゔぃちゔぇれしぇく</string>
 </dict>
 <dict>
   <key>phrase</key>
-  <string>ミルコ・ラドヴィドヴィチ・ヴァレシェク</string>
+  <string>ミルコ・ラドヴィドヴィチ・ヴェレシェク</string>
   <key>shortcut</key>
-  <string>みるこらどヴぃどヴぃちヴぁれしぇく</string>
+  <string>みるこらどヴぃどヴぃちヴぇれしぇく</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11485,6 +11629,12 @@
   <string>眠菌核</string>
   <key>shortcut</key>
   <string>みんきんかく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ミンツ</string>
+  <key>shortcut</key>
+  <string>みんつ</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -11731,6 +11881,12 @@
   <string>メカダック</string>
   <key>shortcut</key>
   <string>めかだっく</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>メギストス</string>
+  <key>shortcut</key>
+  <string>めぎすとす</string>
 </dict>
 <dict>
   <key>phrase</key>
@@ -13129,6 +13285,12 @@
   <string>ロザリン・クルーズチカ・ローエファルタ</string>
   <key>shortcut</key>
   <string>ろざりん・くるーずちか・ろーえふぁるた</string>
+</dict>
+<dict>
+  <key>phrase</key>
+  <string>ロザリン・クルーズチカ・ローエファルタ</string>
+  <key>shortcut</key>
+  <string>ろざりんくるーずちかろーえふぁるた</string>
 </dict>
 <dict>
   <key>phrase</key>

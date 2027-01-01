@@ -64,6 +64,7 @@ export default {
     { hiragana: 'おるまずど', word: 'オルマズド' },
     { hiragana: 'おるまずどしゃー', word: 'オルマズドシャー' },
     { hiragana: 'むざふぁーる', word: 'ムザファール' },
+    { hiragana: 'さりぶどーれい', word: 'サリブ・ドーレイ' },
     { hiragana: 'さりぶ・どーれい', word: 'サリブ・ドーレイ' },
     { hiragana: 'さりぶ', word: 'サリブ' },
     { hiragana: 'どーれい', word: 'ドーレイ' },
